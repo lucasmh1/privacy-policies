@@ -1,11 +1,12 @@
 # Privacy Policy — SKYLINE ZERO
 
 **Effective Date:** November 26, 2026  
-**Developer:** Skyline Zero Studio  
-**Contact:** Lucas.hemlani@gmail.com
+**App Name:** SKYLINE ZERO  
+**Developer:** Hemlani Digital  
+**Contact:** lucas.hemlani@gmail.com
 
 ## 1. Overview
-**SKYLINE ZERO** is a single-player, offline 3D VTOL flying game for Android. Protecting your privacy is simple because the app does not collect, transmit, store, or share any personal information.
+This Privacy Policy applies to the Android application **SKYLINE ZERO**, developed and published by **Hemlani Digital**. **SKYLINE ZERO** is a single-player, offline 3D VTOL flying game for Android. Protecting your privacy is simple because **Hemlani Digital** and **SKYLINE ZERO** do not collect, transmit, store, or share any personal information.
 
 ## 2. Data Collection & Sharing
 - **No Personal Data Collected:** SKYLINE ZERO does not collect your name, email address, location, device identifiers, contacts, photos, or analytics.
@@ -23,4 +24,4 @@ Because SKYLINE ZERO does not collect any personal information from any user, it
 If future versions introduce online features, leaderboards, or optional cloud services, this Privacy Policy will be updated prior to release.
 
 ## 6. Contact
-If you have questions about this Privacy Policy, please contact the developer at Lucas.hemlani@gmail.com or via the support email listed on the Google Play Store listing.
+If you have questions about this Privacy Policy for **SKYLINE ZERO**, please contact **Hemlani Digital** at lucas.hemlani@gmail.com or via the support email listed on the Google Play Store listing.
